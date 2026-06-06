@@ -1,0 +1,30 @@
+[project]
+name = "dba-mcp"
+version = "0.1.0"
+description = "MCP server for SQL Server / Azure SQL: profile-based connections, query, schema introspection."
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.2.0",
+    "sqlalchemy>=2.0",
+    "pyodbc>=5.0",
+    "pii",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.uv.sources]
+pii = { path = "../pii", editable = true }
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["dba*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "integration: end-to-end tests that build a database engine",
+]

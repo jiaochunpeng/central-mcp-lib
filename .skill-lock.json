@@ -1,0 +1,2256 @@
+{
+  "version": 3,
+  "skills": {
+    "microsoft-foundry": {
+      "source": "microsoft/azure-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/microsoft/azure-skills.git",
+      "skillPath": ".github/plugins/azure-skills/skills/microsoft-foundry/SKILL.md",
+      "skillFolderHash": "6581c7847178eac3ad2d3257766efacf86ef17bb",
+      "installedAt": "2026-04-23T19:38:25.171Z",
+      "updatedAt": "2026-06-05T17:17:02.499Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "installedAt": "2026-05-23T17:56:11.400Z",
+      "updatedAt": "2026-05-23T17:56:11.400Z"
+    },
+    "accessibility": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/accessibility/SKILL.md",
+      "skillFolderHash": "63b4c41196b808746f21e3ffbd833619f061864c",
+      "installedAt": "2026-05-23T18:05:34.999Z",
+      "updatedAt": "2026-05-23T18:05:34.999Z"
+    },
+    "agent-architecture-audit": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agent-architecture-audit/SKILL.md",
+      "skillFolderHash": "552cf2b99d5361a31c3d9a9600d973dffca91b1a",
+      "installedAt": "2026-05-23T18:05:35.017Z",
+      "updatedAt": "2026-05-23T18:05:35.017Z"
+    },
+    "agent-eval": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agent-eval/SKILL.md",
+      "skillFolderHash": "c9dc6ac0a05e44f335468fdac784ccc90cc2aa1b",
+      "installedAt": "2026-05-23T18:05:35.054Z",
+      "updatedAt": "2026-05-23T18:05:35.054Z"
+    },
+    "agent-harness-construction": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agent-harness-construction/SKILL.md",
+      "skillFolderHash": "b941cb225c70ea60fa5dfccb46109962b64aaac5",
+      "installedAt": "2026-05-23T18:05:35.070Z",
+      "updatedAt": "2026-05-23T18:05:35.070Z"
+    },
+    "agent-introspection-debugging": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agent-introspection-debugging/SKILL.md",
+      "skillFolderHash": "42841926553ddca438c972d11262a70734ee80c6",
+      "installedAt": "2026-05-23T18:05:35.086Z",
+      "updatedAt": "2026-05-23T18:05:35.086Z"
+    },
+    "agent-payment-x402": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agent-payment-x402/SKILL.md",
+      "skillFolderHash": "09969e6d7f1ecd235edaaa2173e428dbb1f0ccbd",
+      "installedAt": "2026-05-23T18:05:35.104Z",
+      "updatedAt": "2026-05-23T18:05:35.104Z"
+    },
+    "agent-sort": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agent-sort/SKILL.md",
+      "skillFolderHash": "9a457a951962fb2a8e400ac7eb5f0dd1ed2c26e9",
+      "installedAt": "2026-05-23T18:05:35.149Z",
+      "updatedAt": "2026-05-23T18:05:35.149Z"
+    },
+    "agentic-engineering": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agentic-engineering/SKILL.md",
+      "skillFolderHash": "f8f371c1a8b30e925f8098025a90be3c2eec5e84",
+      "installedAt": "2026-05-23T18:05:35.167Z",
+      "updatedAt": "2026-05-23T18:05:35.167Z"
+    },
+    "agentic-os": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/agentic-os/SKILL.md",
+      "skillFolderHash": "be9bc268298ab711adabdef7de6ca57112510715",
+      "installedAt": "2026-05-23T18:05:35.183Z",
+      "updatedAt": "2026-05-23T18:05:35.183Z"
+    },
+    "ai-first-engineering": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ai-first-engineering/SKILL.md",
+      "skillFolderHash": "ba8f2e9b688d8518dcf29c156d1e8e1c54c5a010",
+      "installedAt": "2026-05-23T18:05:35.229Z",
+      "updatedAt": "2026-05-23T18:05:35.229Z"
+    },
+    "ai-regression-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ai-regression-testing/SKILL.md",
+      "skillFolderHash": "aeccbbb0a3cf181550be04dbe461fa245cd2e9c0",
+      "installedAt": "2026-05-23T18:05:35.262Z",
+      "updatedAt": "2026-05-23T18:05:35.262Z"
+    },
+    "android-clean-architecture": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/android-clean-architecture/SKILL.md",
+      "skillFolderHash": "fe53f3638ae2e43397f1e84dfc5a58527040147c",
+      "installedAt": "2026-05-23T18:05:35.280Z",
+      "updatedAt": "2026-05-23T18:05:35.280Z"
+    },
+    "angular-developer": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/angular-developer/SKILL.md",
+      "skillFolderHash": "cc3f1d9b4d0054b4b5b1ce3d9a84e5d7e5de61b3",
+      "installedAt": "2026-05-23T18:05:35.297Z",
+      "updatedAt": "2026-05-23T18:05:35.297Z"
+    },
+    "api-connector-builder": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/api-connector-builder/SKILL.md",
+      "skillFolderHash": "100bc1642afe21f9b8c2503ff64a227b6431dbe1",
+      "installedAt": "2026-05-23T18:05:35.341Z",
+      "updatedAt": "2026-05-23T18:05:35.341Z"
+    },
+    "api-design": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/api-design/SKILL.md",
+      "skillFolderHash": "77b8a29ac11b267bed8f8a1f77f604a9261e89ea",
+      "installedAt": "2026-05-23T18:05:35.390Z",
+      "updatedAt": "2026-05-23T18:05:35.390Z"
+    },
+    "architecture-decision-records": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/architecture-decision-records/SKILL.md",
+      "skillFolderHash": "0c54fc3adb2c05c6a7d2f0b1398f161f8f34fc4e",
+      "installedAt": "2026-05-23T18:05:35.410Z",
+      "updatedAt": "2026-05-23T18:05:35.410Z"
+    },
+    "article-writing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/article-writing/SKILL.md",
+      "skillFolderHash": "1af28d4db8611870bccb0a2ae4f19066d075a001",
+      "installedAt": "2026-05-23T18:05:35.459Z",
+      "updatedAt": "2026-05-23T18:05:35.459Z"
+    },
+    "automation-audit-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/automation-audit-ops/SKILL.md",
+      "skillFolderHash": "7320bbdf3ff9d823ec6fb0341a727da5404b1cae",
+      "installedAt": "2026-05-23T18:05:35.480Z",
+      "updatedAt": "2026-05-23T18:05:35.480Z"
+    },
+    "autonomous-agent-harness": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/autonomous-agent-harness/SKILL.md",
+      "skillFolderHash": "cb4306ec5e431751e24e2ef3dcf7a19a58a2c478",
+      "installedAt": "2026-05-23T18:05:35.497Z",
+      "updatedAt": "2026-05-23T18:05:35.497Z"
+    },
+    "autonomous-loops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/autonomous-loops/SKILL.md",
+      "skillFolderHash": "0eb38d2f4aef7905e522f834f581604d928a4db1",
+      "installedAt": "2026-05-23T18:05:35.534Z",
+      "updatedAt": "2026-05-23T18:05:35.534Z"
+    },
+    "backend-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/backend-patterns/SKILL.md",
+      "skillFolderHash": "cdfa070774054a5585f50cf33b6da07106b7576e",
+      "installedAt": "2026-05-23T18:05:35.567Z",
+      "updatedAt": "2026-05-23T18:05:35.567Z"
+    },
+    "benchmark": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/benchmark/SKILL.md",
+      "skillFolderHash": "bc6109c82f65669d6758642156bd5dc190d36c85",
+      "installedAt": "2026-05-23T18:05:35.618Z",
+      "updatedAt": "2026-05-23T18:05:35.618Z"
+    },
+    "blender-motion-state-inspection": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/blender-motion-state-inspection/SKILL.md",
+      "skillFolderHash": "ccb174f1165ea91903222d9d3d5a370a22973cfc",
+      "installedAt": "2026-05-23T18:05:35.667Z",
+      "updatedAt": "2026-05-23T18:05:35.667Z"
+    },
+    "blueprint": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/blueprint/SKILL.md",
+      "skillFolderHash": "327eebd80a51be3d91bb314bdfabe31586beb31c",
+      "installedAt": "2026-05-23T18:05:35.705Z",
+      "updatedAt": "2026-05-23T18:05:35.705Z"
+    },
+    "brand-voice": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/brand-voice/SKILL.md",
+      "skillFolderHash": "222da7cb18272f6af6139c27a2c6db90e57cafab",
+      "installedAt": "2026-05-23T18:05:35.723Z",
+      "updatedAt": "2026-05-23T18:05:35.723Z"
+    },
+    "browser-qa": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/browser-qa/SKILL.md",
+      "skillFolderHash": "07f11915229bdd5afe1166d5b33c356dfd00f28f",
+      "installedAt": "2026-05-23T18:05:35.741Z",
+      "updatedAt": "2026-05-23T18:05:35.741Z"
+    },
+    "bun-runtime": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/bun-runtime/SKILL.md",
+      "skillFolderHash": "249478f571c893aa6764317973a3a42cbe03d3c2",
+      "installedAt": "2026-05-23T18:05:35.762Z",
+      "updatedAt": "2026-05-23T18:05:35.762Z"
+    },
+    "canary-watch": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/canary-watch/SKILL.md",
+      "skillFolderHash": "9426c46683e98c84fa42c5ce123520999ed59ced",
+      "installedAt": "2026-05-23T18:05:35.795Z",
+      "updatedAt": "2026-05-23T18:05:35.795Z"
+    },
+    "carrier-relationship-management": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/carrier-relationship-management/SKILL.md",
+      "skillFolderHash": "39e83a01bedfbbfad337728350b3ad401cb44596",
+      "installedAt": "2026-05-23T18:05:35.832Z",
+      "updatedAt": "2026-05-23T18:05:35.832Z"
+    },
+    "cisco-ios-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/cisco-ios-patterns/SKILL.md",
+      "skillFolderHash": "b21d5dca1035e24920fa90470467e7b4597acc17",
+      "installedAt": "2026-05-23T18:05:35.851Z",
+      "updatedAt": "2026-05-23T18:05:35.851Z"
+    },
+    "ck": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ck/SKILL.md",
+      "skillFolderHash": "3a412abe8b8f4e1b4324b4a409932902a2edcb5e",
+      "installedAt": "2026-05-23T18:05:35.893Z",
+      "updatedAt": "2026-05-23T18:05:35.893Z"
+    },
+    "claude-devfleet": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/claude-devfleet/SKILL.md",
+      "skillFolderHash": "0a32c9921a10e5a17c1456d08d2554968e3e4c97",
+      "installedAt": "2026-05-23T18:05:35.946Z",
+      "updatedAt": "2026-05-23T18:05:35.946Z"
+    },
+    "click-path-audit": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/click-path-audit/SKILL.md",
+      "skillFolderHash": "f8aafa03076935ce572f4c865c5cac4d99aa3813",
+      "installedAt": "2026-05-23T18:05:35.964Z",
+      "updatedAt": "2026-05-23T18:05:35.964Z"
+    },
+    "clickhouse-io": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/clickhouse-io/SKILL.md",
+      "skillFolderHash": "6eda06d5468db7abc6aa46e0691bc4e525d16828",
+      "installedAt": "2026-05-23T18:05:35.982Z",
+      "updatedAt": "2026-05-23T18:05:35.982Z"
+    },
+    "code-tour": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/code-tour/SKILL.md",
+      "skillFolderHash": "146dd604fc65f294f216ad04bb15b2bd3529d610",
+      "installedAt": "2026-05-23T18:05:36.002Z",
+      "updatedAt": "2026-05-23T18:05:36.002Z"
+    },
+    "codebase-onboarding": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/codebase-onboarding/SKILL.md",
+      "skillFolderHash": "5ef4b37bb35b346e893bc8148d22a44b5260b1dc",
+      "installedAt": "2026-05-23T18:05:36.044Z",
+      "updatedAt": "2026-05-23T18:05:36.044Z"
+    },
+    "coding-standards": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/coding-standards/SKILL.md",
+      "skillFolderHash": "032934256c0bcda30f441ce57f00898f825831e3",
+      "installedAt": "2026-05-23T18:05:36.076Z",
+      "updatedAt": "2026-05-23T18:05:36.076Z"
+    },
+    "compose-multiplatform-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/compose-multiplatform-patterns/SKILL.md",
+      "skillFolderHash": "20c851c08ab1b2745dd8be35000d8e60267ae56e",
+      "installedAt": "2026-05-23T18:05:36.107Z",
+      "updatedAt": "2026-05-23T18:05:36.107Z"
+    },
+    "configure-ecc": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/configure-ecc/SKILL.md",
+      "skillFolderHash": "308c5cbb3428aa1a5a35ed029f628a0cca1291f9",
+      "installedAt": "2026-05-23T18:05:36.148Z",
+      "updatedAt": "2026-05-23T18:05:36.148Z"
+    },
+    "connections-optimizer": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/connections-optimizer/SKILL.md",
+      "skillFolderHash": "7e718ea19153832ef71ff43237266cc607bce429",
+      "installedAt": "2026-05-23T18:05:36.166Z",
+      "updatedAt": "2026-05-23T18:05:36.166Z"
+    },
+    "content-engine": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/content-engine/SKILL.md",
+      "skillFolderHash": "c8a50cc343e5d09b6890d2d1b7dd952cecf8c0be",
+      "installedAt": "2026-05-23T18:05:36.193Z",
+      "updatedAt": "2026-05-23T18:05:36.193Z"
+    },
+    "content-hash-cache-pattern": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/content-hash-cache-pattern/SKILL.md",
+      "skillFolderHash": "52873e76e1d8903aaefface3681c06734d5abc89",
+      "installedAt": "2026-05-23T18:05:36.211Z",
+      "updatedAt": "2026-05-23T18:05:36.211Z"
+    },
+    "context-budget": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/context-budget/SKILL.md",
+      "skillFolderHash": "76530b55f493855369afe86f1320060b07a73f36",
+      "installedAt": "2026-05-23T18:05:36.259Z",
+      "updatedAt": "2026-05-23T18:05:36.259Z"
+    },
+    "continuous-agent-loop": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/continuous-agent-loop/SKILL.md",
+      "skillFolderHash": "91c199b4091dfea75d375acaae1463b871a8a0ee",
+      "installedAt": "2026-05-23T18:05:36.278Z",
+      "updatedAt": "2026-05-23T18:05:36.278Z"
+    },
+    "continuous-learning": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/continuous-learning/SKILL.md",
+      "skillFolderHash": "89128b5aea73cb875725eb19b7ec02ccd76a5d5d",
+      "installedAt": "2026-05-23T18:05:36.295Z",
+      "updatedAt": "2026-05-23T18:05:36.295Z"
+    },
+    "continuous-learning-v2": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/continuous-learning-v2/SKILL.md",
+      "skillFolderHash": "57f8d166e15bd4d3f31524890c5f9b5bb9778388",
+      "installedAt": "2026-05-23T18:05:36.317Z",
+      "updatedAt": "2026-05-23T18:05:36.317Z"
+    },
+    "cost-aware-llm-pipeline": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/cost-aware-llm-pipeline/SKILL.md",
+      "skillFolderHash": "6e79f0c38f6725f0ec282818d4de628162b5a583",
+      "installedAt": "2026-05-23T18:05:36.360Z",
+      "updatedAt": "2026-05-23T18:05:36.360Z"
+    },
+    "cost-tracking": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/cost-tracking/SKILL.md",
+      "skillFolderHash": "3ac38e4151c55699d21c0b778f055176f8753d6b",
+      "installedAt": "2026-05-23T18:05:36.410Z",
+      "updatedAt": "2026-05-23T18:05:36.410Z"
+    },
+    "council": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/council/SKILL.md",
+      "skillFolderHash": "210c230d69e424d1ae76aae06b37daf4f1b1a275",
+      "installedAt": "2026-05-23T18:05:36.459Z",
+      "updatedAt": "2026-05-23T18:05:36.459Z"
+    },
+    "cpp-coding-standards": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/cpp-coding-standards/SKILL.md",
+      "skillFolderHash": "84ccb47f24540e81c1fc424f570d92fb7383e3f9",
+      "installedAt": "2026-05-23T18:05:36.477Z",
+      "updatedAt": "2026-05-23T18:05:36.477Z"
+    },
+    "cpp-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/cpp-testing/SKILL.md",
+      "skillFolderHash": "79a134d3e2e701b58725335871b26b65c7a720eb",
+      "installedAt": "2026-05-23T18:05:36.495Z",
+      "updatedAt": "2026-05-23T18:05:36.495Z"
+    },
+    "crosspost": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/crosspost/SKILL.md",
+      "skillFolderHash": "288085fcddf8a304bd0ffc31e2d457097ed77b73",
+      "installedAt": "2026-05-23T18:05:36.541Z",
+      "updatedAt": "2026-05-23T18:05:36.541Z"
+    },
+    "csharp-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/csharp-testing/SKILL.md",
+      "skillFolderHash": "096c72755090c170f70b2ad620be05eeab40275b",
+      "installedAt": "2026-05-23T18:05:36.586Z",
+      "updatedAt": "2026-05-23T18:05:36.586Z"
+    },
+    "customer-billing-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/customer-billing-ops/SKILL.md",
+      "skillFolderHash": "2a2bf1b41281ff0d6e7330eff1800c753b1059fb",
+      "installedAt": "2026-05-23T18:05:36.604Z",
+      "updatedAt": "2026-05-23T18:05:36.604Z"
+    },
+    "customs-trade-compliance": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/customs-trade-compliance/SKILL.md",
+      "skillFolderHash": "0ff34fb5018a9e63f017fe82240b4ac8fafaf1a9",
+      "installedAt": "2026-05-23T18:05:36.624Z",
+      "updatedAt": "2026-05-23T18:05:36.624Z"
+    },
+    "dart-flutter-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/dart-flutter-patterns/SKILL.md",
+      "skillFolderHash": "5e8b343096164d8396a8e9ea99fb997c6db983d5",
+      "installedAt": "2026-05-23T18:05:36.663Z",
+      "updatedAt": "2026-05-23T18:05:36.663Z"
+    },
+    "dashboard-builder": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/dashboard-builder/SKILL.md",
+      "skillFolderHash": "b46909c52b51540a03182dff498a46dfb9b6d96f",
+      "installedAt": "2026-05-23T18:05:36.686Z",
+      "updatedAt": "2026-05-23T18:05:36.686Z"
+    },
+    "data-scraper-agent": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/data-scraper-agent/SKILL.md",
+      "skillFolderHash": "29d51a62167ad0a39facfea10f4adbd27643b34c",
+      "installedAt": "2026-05-23T18:05:36.703Z",
+      "updatedAt": "2026-05-23T18:05:36.703Z"
+    },
+    "database-migrations": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/database-migrations/SKILL.md",
+      "skillFolderHash": "7ecec93861104c918ba15113a49dbd2c8304f6a2",
+      "installedAt": "2026-05-23T18:05:36.721Z",
+      "updatedAt": "2026-05-23T18:05:36.721Z"
+    },
+    "deep-research": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/deep-research/SKILL.md",
+      "skillFolderHash": "dc3906e697e9e0c936f56fa6b411b91c888ce16b",
+      "installedAt": "2026-05-23T18:05:36.770Z",
+      "updatedAt": "2026-05-23T18:05:36.770Z"
+    },
+    "defi-amm-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/defi-amm-security/SKILL.md",
+      "skillFolderHash": "996e12afdbb6f6eea651ea4cc6c215436f8e4662",
+      "installedAt": "2026-05-23T18:05:36.819Z",
+      "updatedAt": "2026-05-23T18:05:36.819Z"
+    },
+    "deployment-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/deployment-patterns/SKILL.md",
+      "skillFolderHash": "f8550ca525c929f3ddf44ce7b54019e644cc37a6",
+      "installedAt": "2026-05-23T18:05:36.868Z",
+      "updatedAt": "2026-05-23T18:05:36.868Z"
+    },
+    "design-system": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/design-system/SKILL.md",
+      "skillFolderHash": "eb6d213e7a612d2bd535a309d752b3cae3f6bea1",
+      "installedAt": "2026-05-23T18:05:36.921Z",
+      "updatedAt": "2026-05-23T18:05:36.921Z"
+    },
+    "django-celery": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/django-celery/SKILL.md",
+      "skillFolderHash": "9cb358fa606b24f7c0f940896b04e9466ffd2447",
+      "installedAt": "2026-05-23T18:05:36.969Z",
+      "updatedAt": "2026-05-23T18:05:36.969Z"
+    },
+    "django-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/django-patterns/SKILL.md",
+      "skillFolderHash": "d48dfdc4c50a5097b19d17476fcd3920d862e53b",
+      "installedAt": "2026-05-23T18:05:37.003Z",
+      "updatedAt": "2026-05-23T18:05:37.003Z"
+    },
+    "django-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/django-security/SKILL.md",
+      "skillFolderHash": "21fa76d8d889c9f9986e64164cfa33a2091c78e4",
+      "installedAt": "2026-05-23T18:05:37.020Z",
+      "updatedAt": "2026-05-23T18:05:37.020Z"
+    },
+    "django-tdd": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/django-tdd/SKILL.md",
+      "skillFolderHash": "ce591b3b0446aac2a0cd74b21ae9d4899cf4bbe8",
+      "installedAt": "2026-05-23T18:05:37.052Z",
+      "updatedAt": "2026-05-23T18:05:37.052Z"
+    },
+    "django-verification": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/django-verification/SKILL.md",
+      "skillFolderHash": "6bc2c7371fc367826d932976a2e5f98ba076d1e0",
+      "installedAt": "2026-05-23T18:05:37.103Z",
+      "updatedAt": "2026-05-23T18:05:37.103Z"
+    },
+    "dmux-workflows": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/dmux-workflows/SKILL.md",
+      "skillFolderHash": "5ac141a5d40b466d354ddbfb740fd7043921b44e",
+      "installedAt": "2026-05-23T18:05:37.121Z",
+      "updatedAt": "2026-05-23T18:05:37.121Z"
+    },
+    "docker-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/docker-patterns/SKILL.md",
+      "skillFolderHash": "31da5564523d2ca04e3ba73d63c569c5f7d53c06",
+      "installedAt": "2026-05-23T18:05:37.168Z",
+      "updatedAt": "2026-05-23T18:05:37.168Z"
+    },
+    "documentation-lookup": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/documentation-lookup/SKILL.md",
+      "skillFolderHash": "ab12962f94d0ff05266b7bf90198f635120af690",
+      "installedAt": "2026-05-23T18:05:37.186Z",
+      "updatedAt": "2026-05-23T18:05:37.186Z"
+    },
+    "dotnet-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/dotnet-patterns/SKILL.md",
+      "skillFolderHash": "5fba1b0a1f3babc41034ba044a6dc812785811b3",
+      "installedAt": "2026-05-23T18:05:37.204Z",
+      "updatedAt": "2026-05-23T18:05:37.204Z"
+    },
+    "e2e-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/e2e-testing/SKILL.md",
+      "skillFolderHash": "2404db46bb624f9e06d20c63c0fb48601292de69",
+      "installedAt": "2026-05-23T18:05:37.256Z",
+      "updatedAt": "2026-05-23T18:05:37.256Z"
+    },
+    "ecc-guide": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ecc-guide/SKILL.md",
+      "skillFolderHash": "6686312aabd39bd1feb143b144ca090e65527af6",
+      "installedAt": "2026-05-23T18:05:37.288Z",
+      "updatedAt": "2026-05-23T18:05:37.288Z"
+    },
+    "ecc-tools-cost-audit": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ecc-tools-cost-audit/SKILL.md",
+      "skillFolderHash": "c65359475b93cf998c75db8c65cbcd54092973af",
+      "installedAt": "2026-05-23T18:05:37.305Z",
+      "updatedAt": "2026-05-23T18:05:37.305Z"
+    },
+    "email-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/email-ops/SKILL.md",
+      "skillFolderHash": "d62d7c32084290ce52c53b767b4fb7b6e0d52a9b",
+      "installedAt": "2026-05-23T18:05:37.351Z",
+      "updatedAt": "2026-05-23T18:05:37.351Z"
+    },
+    "energy-procurement": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/energy-procurement/SKILL.md",
+      "skillFolderHash": "71975cae7d8e12b54719f5b10ac9ac3c05d4813b",
+      "installedAt": "2026-05-23T18:05:37.368Z",
+      "updatedAt": "2026-05-23T18:05:37.368Z"
+    },
+    "enterprise-agent-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/enterprise-agent-ops/SKILL.md",
+      "skillFolderHash": "e2caa53f7e799315f610dfbe7eb60fde41d1d77f",
+      "installedAt": "2026-05-23T18:05:37.402Z",
+      "updatedAt": "2026-05-23T18:05:37.402Z"
+    },
+    "error-handling": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/error-handling/SKILL.md",
+      "skillFolderHash": "e8fd498d9a53b081c2f1a36a9ad6e0d2f305434a",
+      "installedAt": "2026-05-23T18:05:37.452Z",
+      "updatedAt": "2026-05-23T18:05:37.452Z"
+    },
+    "eval-harness": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/eval-harness/SKILL.md",
+      "skillFolderHash": "25f93a05cd87fa4cd556cef3992d9e1b5966f577",
+      "installedAt": "2026-05-23T18:05:37.503Z",
+      "updatedAt": "2026-05-23T18:05:37.503Z"
+    },
+    "evm-token-decimals": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/evm-token-decimals/SKILL.md",
+      "skillFolderHash": "462a2d210bfb688656f5fda6b227c463f7cfc762",
+      "installedAt": "2026-05-23T18:05:37.520Z",
+      "updatedAt": "2026-05-23T18:05:37.520Z"
+    },
+    "exa-search": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/exa-search/SKILL.md",
+      "skillFolderHash": "d374d8116de040342e242529d6a04bb8bcd483fd",
+      "installedAt": "2026-05-23T18:05:37.566Z",
+      "updatedAt": "2026-05-23T18:05:37.566Z"
+    },
+    "fal-ai-media": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/fal-ai-media/SKILL.md",
+      "skillFolderHash": "f95f5c6ffa7caf3c304d775e5d0a7de8cae655af",
+      "installedAt": "2026-05-23T18:05:37.586Z",
+      "updatedAt": "2026-05-23T18:05:37.586Z"
+    },
+    "fastapi-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/fastapi-patterns/SKILL.md",
+      "skillFolderHash": "211e3a0da9ef17a4b90be8484402e4f6c129b3d4",
+      "installedAt": "2026-05-23T18:05:37.619Z",
+      "updatedAt": "2026-05-23T18:05:37.619Z"
+    },
+    "finance-billing-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/finance-billing-ops/SKILL.md",
+      "skillFolderHash": "efaf00be7b593ade12c35c9a3c125573ef29c86d",
+      "installedAt": "2026-05-23T18:05:37.637Z",
+      "updatedAt": "2026-05-23T18:05:37.637Z"
+    },
+    "flox-environments": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/flox-environments/SKILL.md",
+      "skillFolderHash": "634b1bf8669f9572ac6bc94feb0252f392a131c2",
+      "installedAt": "2026-05-23T18:05:37.654Z",
+      "updatedAt": "2026-05-23T18:05:37.654Z"
+    },
+    "flutter-dart-code-review": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/flutter-dart-code-review/SKILL.md",
+      "skillFolderHash": "bd41ed63f05c31aca7215f763fe559807bba91df",
+      "installedAt": "2026-05-23T18:05:37.698Z",
+      "updatedAt": "2026-05-23T18:05:37.698Z"
+    },
+    "foundation-models-on-device": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/foundation-models-on-device/SKILL.md",
+      "skillFolderHash": "339017a28d23c0eeb6cffdf13d8c567fdaad7101",
+      "installedAt": "2026-05-23T18:05:37.735Z",
+      "updatedAt": "2026-05-23T18:05:37.735Z"
+    },
+    "frontend-design-direction": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/frontend-design-direction/SKILL.md",
+      "skillFolderHash": "f67be14db041cad6685e45ac7408a9330a5dfac4",
+      "installedAt": "2026-05-23T18:05:37.753Z",
+      "updatedAt": "2026-05-23T18:05:37.753Z"
+    },
+    "frontend-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/frontend-patterns/SKILL.md",
+      "skillFolderHash": "54d5f1ee45ecc191c331635f4f5aaa3bdfb1ef39",
+      "installedAt": "2026-05-23T18:05:37.770Z",
+      "updatedAt": "2026-05-23T18:05:37.770Z"
+    },
+    "frontend-slides": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/frontend-slides/SKILL.md",
+      "skillFolderHash": "23a5c454498632a9dadf030dbbc4a3354a404a0c",
+      "installedAt": "2026-05-23T18:05:37.792Z",
+      "updatedAt": "2026-05-23T18:05:37.792Z"
+    },
+    "fsharp-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/fsharp-testing/SKILL.md",
+      "skillFolderHash": "f9eb3e83afc8b1cbf6d0d5b39e03965f5d22e4f8",
+      "installedAt": "2026-05-23T18:05:37.811Z",
+      "updatedAt": "2026-05-23T18:05:37.811Z"
+    },
+    "gan-style-harness": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/gan-style-harness/SKILL.md",
+      "skillFolderHash": "d7f282719cadaa313e9adec21c2aaa7813e9cb35",
+      "installedAt": "2026-05-23T18:05:37.856Z",
+      "updatedAt": "2026-05-23T18:05:37.856Z"
+    },
+    "gateguard": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/gateguard/SKILL.md",
+      "skillFolderHash": "4de21730ef7ec884e668de3dff5c95b15385f08b",
+      "installedAt": "2026-05-23T18:05:37.906Z",
+      "updatedAt": "2026-05-23T18:05:37.906Z"
+    },
+    "git-workflow": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/git-workflow/SKILL.md",
+      "skillFolderHash": "f00bfd8f71f5db17f2c1f9df20d4c5ea73ead86e",
+      "installedAt": "2026-05-23T18:05:37.953Z",
+      "updatedAt": "2026-05-23T18:05:37.953Z"
+    },
+    "github-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/github-ops/SKILL.md",
+      "skillFolderHash": "94310d703dcdc944118d6762188f9a02f6cee8fe",
+      "installedAt": "2026-05-23T18:05:38.007Z",
+      "updatedAt": "2026-05-23T18:05:38.007Z"
+    },
+    "golang-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/golang-patterns/SKILL.md",
+      "skillFolderHash": "1f85aa91c8e9e901953ad3215c826f2a31a5b6e3",
+      "installedAt": "2026-05-23T18:05:38.056Z",
+      "updatedAt": "2026-05-23T18:05:38.056Z"
+    },
+    "golang-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/golang-testing/SKILL.md",
+      "skillFolderHash": "7fad33a9354adc951ae015d008c7c6478f3f1c1b",
+      "installedAt": "2026-05-23T18:05:38.075Z",
+      "updatedAt": "2026-05-23T18:05:38.075Z"
+    },
+    "google-workspace-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/google-workspace-ops/SKILL.md",
+      "skillFolderHash": "08d872d5d97056d413a079b79de5efe2ceacfe3f",
+      "installedAt": "2026-05-23T18:05:38.110Z",
+      "updatedAt": "2026-05-23T18:05:38.110Z"
+    },
+    "healthcare-cdss-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/healthcare-cdss-patterns/SKILL.md",
+      "skillFolderHash": "4418e96d01ef20b081ad388d4311bca569fc4503",
+      "installedAt": "2026-05-23T18:05:38.157Z",
+      "updatedAt": "2026-05-23T18:05:38.157Z"
+    },
+    "healthcare-emr-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/healthcare-emr-patterns/SKILL.md",
+      "skillFolderHash": "3de2ddc3b35959f0d5814683b74aeecf857db7dc",
+      "installedAt": "2026-05-23T18:05:38.182Z",
+      "updatedAt": "2026-05-23T18:05:38.182Z"
+    },
+    "healthcare-eval-harness": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/healthcare-eval-harness/SKILL.md",
+      "skillFolderHash": "878249beaa79b2f771cfa07faf5f78e5f965a3c6",
+      "installedAt": "2026-05-23T18:05:38.200Z",
+      "updatedAt": "2026-05-23T18:05:38.200Z"
+    },
+    "healthcare-phi-compliance": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/healthcare-phi-compliance/SKILL.md",
+      "skillFolderHash": "81be490d78ecc41f0ac5f2976fac24ce9e309668",
+      "installedAt": "2026-05-23T18:05:38.242Z",
+      "updatedAt": "2026-05-23T18:05:38.242Z"
+    },
+    "hermes-imports": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/hermes-imports/SKILL.md",
+      "skillFolderHash": "98318811bef23700c5adb762225c93a3d0140083",
+      "installedAt": "2026-05-23T18:05:38.264Z",
+      "updatedAt": "2026-05-23T18:05:38.264Z"
+    },
+    "hexagonal-architecture": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/hexagonal-architecture/SKILL.md",
+      "skillFolderHash": "cd7d565a8908c6b8ba59acc776adab1ecea26f5a",
+      "installedAt": "2026-05-23T18:05:38.282Z",
+      "updatedAt": "2026-05-23T18:05:38.282Z"
+    },
+    "hipaa-compliance": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/hipaa-compliance/SKILL.md",
+      "skillFolderHash": "2d5ad0a2ff968e2e793f5fa064357315717d5640",
+      "installedAt": "2026-05-23T18:05:38.299Z",
+      "updatedAt": "2026-05-23T18:05:38.299Z"
+    },
+    "homelab-network-readiness": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/homelab-network-readiness/SKILL.md",
+      "skillFolderHash": "294207e7143eae9af93f4dbadfe03e8d9fee1ac3",
+      "installedAt": "2026-05-23T18:05:38.317Z",
+      "updatedAt": "2026-05-23T18:05:38.317Z"
+    },
+    "homelab-network-setup": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/homelab-network-setup/SKILL.md",
+      "skillFolderHash": "4e877935bcafc690fe5bf44a92867bcf3d2d9c1a",
+      "installedAt": "2026-05-23T18:05:38.334Z",
+      "updatedAt": "2026-05-23T18:05:38.334Z"
+    },
+    "homelab-pihole-dns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/homelab-pihole-dns/SKILL.md",
+      "skillFolderHash": "99a961cafb0c3c6caff1728787759477daae5b32",
+      "installedAt": "2026-05-23T18:05:38.351Z",
+      "updatedAt": "2026-05-23T18:05:38.351Z"
+    },
+    "homelab-vlan-segmentation": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/homelab-vlan-segmentation/SKILL.md",
+      "skillFolderHash": "c61390ad9a560e6bffea01ad90ca16bbac3e09da",
+      "installedAt": "2026-05-23T18:05:38.390Z",
+      "updatedAt": "2026-05-23T18:05:38.390Z"
+    },
+    "homelab-wireguard-vpn": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/homelab-wireguard-vpn/SKILL.md",
+      "skillFolderHash": "dc1f5cfc3d6e8bb6e13f6449db1414a31104dd52",
+      "installedAt": "2026-05-23T18:05:38.431Z",
+      "updatedAt": "2026-05-23T18:05:38.431Z"
+    },
+    "hookify-rules": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/hookify-rules/SKILL.md",
+      "skillFolderHash": "2e7dab7f6fe03dfee1f5aaec6f89f9a4f2d200d9",
+      "installedAt": "2026-05-23T18:05:38.467Z",
+      "updatedAt": "2026-05-23T18:05:38.467Z"
+    },
+    "inventory-demand-planning": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/inventory-demand-planning/SKILL.md",
+      "skillFolderHash": "bbee422b2d5ebd9665469f3071d9295728665099",
+      "installedAt": "2026-05-23T18:05:38.515Z",
+      "updatedAt": "2026-05-23T18:05:38.515Z"
+    },
+    "investor-materials": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/investor-materials/SKILL.md",
+      "skillFolderHash": "eacd949de55f772b5416e92fc350bd040837e5e3",
+      "installedAt": "2026-05-23T18:05:38.559Z",
+      "updatedAt": "2026-05-23T18:05:38.559Z"
+    },
+    "investor-outreach": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/investor-outreach/SKILL.md",
+      "skillFolderHash": "2dc5308921f1de134d3cbd226ab595857325fd7d",
+      "installedAt": "2026-05-23T18:05:38.596Z",
+      "updatedAt": "2026-05-23T18:05:38.596Z"
+    },
+    "ios-icon-gen": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ios-icon-gen/SKILL.md",
+      "skillFolderHash": "f4305b26c977a9a625d95f37eee74ac6556faec3",
+      "installedAt": "2026-05-23T18:05:38.649Z",
+      "updatedAt": "2026-05-23T18:05:38.649Z"
+    },
+    "iterative-retrieval": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/iterative-retrieval/SKILL.md",
+      "skillFolderHash": "d11f7de388c30d9f19e6d86a49be10a0b09ebf3c",
+      "installedAt": "2026-05-23T18:05:38.673Z",
+      "updatedAt": "2026-05-23T18:05:38.673Z"
+    },
+    "java-coding-standards": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/java-coding-standards/SKILL.md",
+      "skillFolderHash": "3af5d8d7228af3efdd7ef82a910947091c8f0c54",
+      "installedAt": "2026-05-23T18:05:38.711Z",
+      "updatedAt": "2026-05-23T18:05:38.711Z"
+    },
+    "jira-integration": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/jira-integration/SKILL.md",
+      "skillFolderHash": "a492621aa0b1f3c90cb050108db8fa3cfe30874c",
+      "installedAt": "2026-05-23T18:05:38.729Z",
+      "updatedAt": "2026-05-23T18:05:38.729Z"
+    },
+    "jpa-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/jpa-patterns/SKILL.md",
+      "skillFolderHash": "e6d6369d807fa14657e8c76dd0e455371396550c",
+      "installedAt": "2026-05-23T18:05:38.751Z",
+      "updatedAt": "2026-05-23T18:05:38.751Z"
+    },
+    "knowledge-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/knowledge-ops/SKILL.md",
+      "skillFolderHash": "1d45783ccc4a66bd93ceb56ed4cd8e84af9d0041",
+      "installedAt": "2026-05-23T18:05:38.769Z",
+      "updatedAt": "2026-05-23T18:05:38.769Z"
+    },
+    "kotlin-coroutines-flows": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/kotlin-coroutines-flows/SKILL.md",
+      "skillFolderHash": "2f99802b2847c2ac09fc1b8071f97bb952986893",
+      "installedAt": "2026-05-23T18:05:38.818Z",
+      "updatedAt": "2026-05-23T18:05:38.818Z"
+    },
+    "kotlin-exposed-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/kotlin-exposed-patterns/SKILL.md",
+      "skillFolderHash": "1123f74107f04a0b7773cb0b1e9943ede5cee79a",
+      "installedAt": "2026-05-23T18:05:38.867Z",
+      "updatedAt": "2026-05-23T18:05:38.867Z"
+    },
+    "kotlin-ktor-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/kotlin-ktor-patterns/SKILL.md",
+      "skillFolderHash": "d1e5b67c93a2fb0de86e814ecab7631fec543160",
+      "installedAt": "2026-05-23T18:05:38.887Z",
+      "updatedAt": "2026-05-23T18:05:38.887Z"
+    },
+    "kotlin-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/kotlin-patterns/SKILL.md",
+      "skillFolderHash": "22f7eda9353c5a2df5d10bd95ab23de1c5b49438",
+      "installedAt": "2026-05-23T18:05:38.911Z",
+      "updatedAt": "2026-05-23T18:05:38.911Z"
+    },
+    "kotlin-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/kotlin-testing/SKILL.md",
+      "skillFolderHash": "93f88d0e11f5463f6378a076542f779007b5a104",
+      "installedAt": "2026-05-23T18:05:38.958Z",
+      "updatedAt": "2026-05-23T18:05:38.958Z"
+    },
+    "laravel-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/laravel-patterns/SKILL.md",
+      "skillFolderHash": "5be3de3c31822176ed5f82e9ca259027efab7e03",
+      "installedAt": "2026-05-23T18:05:38.978Z",
+      "updatedAt": "2026-05-23T18:05:38.978Z"
+    },
+    "laravel-plugin-discovery": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/laravel-plugin-discovery/SKILL.md",
+      "skillFolderHash": "a7ec1481237f489546119890dbbd4edc1cc5a606",
+      "installedAt": "2026-05-23T18:05:39.021Z",
+      "updatedAt": "2026-05-23T18:05:39.021Z"
+    },
+    "laravel-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/laravel-security/SKILL.md",
+      "skillFolderHash": "514d161c5142aefade21114ae30948c23cc113a2",
+      "installedAt": "2026-05-23T18:05:39.069Z",
+      "updatedAt": "2026-05-23T18:05:39.069Z"
+    },
+    "laravel-tdd": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/laravel-tdd/SKILL.md",
+      "skillFolderHash": "cd37a37159869212bb28fa5b51e818d712f49327",
+      "installedAt": "2026-05-23T18:05:39.119Z",
+      "updatedAt": "2026-05-23T18:05:39.119Z"
+    },
+    "laravel-verification": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/laravel-verification/SKILL.md",
+      "skillFolderHash": "0142eccfe321ae95c10b9d2ca5d8824f6997abf7",
+      "installedAt": "2026-05-23T18:05:39.137Z",
+      "updatedAt": "2026-05-23T18:05:39.137Z"
+    },
+    "lead-intelligence": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/lead-intelligence/SKILL.md",
+      "skillFolderHash": "4cd63487fa6403d1fa553e1ae5a8ec34ac47ec8a",
+      "installedAt": "2026-05-23T18:05:39.167Z",
+      "updatedAt": "2026-05-23T18:05:39.167Z"
+    },
+    "liquid-glass-design": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/liquid-glass-design/SKILL.md",
+      "skillFolderHash": "124df097aebc0d331025da700f6450767a7b8bcb",
+      "installedAt": "2026-05-23T18:05:39.218Z",
+      "updatedAt": "2026-05-23T18:05:39.218Z"
+    },
+    "llm-trading-agent-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/llm-trading-agent-security/SKILL.md",
+      "skillFolderHash": "71f03ee5d30420650ac5983d13165ae662ef2ccd",
+      "installedAt": "2026-05-23T18:05:39.238Z",
+      "updatedAt": "2026-05-23T18:05:39.238Z"
+    },
+    "logistics-exception-management": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/logistics-exception-management/SKILL.md",
+      "skillFolderHash": "3c3cdcc81ca3d321a332773c8200a5e2a1e9d9cf",
+      "installedAt": "2026-05-23T18:05:39.284Z",
+      "updatedAt": "2026-05-23T18:05:39.284Z"
+    },
+    "make-interfaces-feel-better": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/make-interfaces-feel-better/SKILL.md",
+      "skillFolderHash": "b9454761aea43f3ff07516bcf7a1241330beb100",
+      "installedAt": "2026-05-23T18:05:39.339Z",
+      "updatedAt": "2026-05-23T18:05:39.339Z"
+    },
+    "manim-video": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/manim-video/SKILL.md",
+      "skillFolderHash": "02a1fd5c0d249e4429fc54e90898c1a708cbb777",
+      "installedAt": "2026-05-23T18:05:39.363Z",
+      "updatedAt": "2026-05-23T18:05:39.363Z"
+    },
+    "market-research": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/market-research/SKILL.md",
+      "skillFolderHash": "ff66241d0ca0cbd247445c363c943253fade27ad",
+      "installedAt": "2026-05-23T18:05:39.402Z",
+      "updatedAt": "2026-05-23T18:05:39.402Z"
+    },
+    "mcp-server-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/mcp-server-patterns/SKILL.md",
+      "skillFolderHash": "f6cc4f95cbabe512ed5e84e52f77df140d02aefd",
+      "installedAt": "2026-05-23T18:05:39.421Z",
+      "updatedAt": "2026-05-23T18:05:39.421Z"
+    },
+    "messages-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/messages-ops/SKILL.md",
+      "skillFolderHash": "f8673334a2eb0f9c1030f924ae555d13c85707d4",
+      "installedAt": "2026-05-23T18:05:39.443Z",
+      "updatedAt": "2026-05-23T18:05:39.443Z"
+    },
+    "mle-workflow": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/mle-workflow/SKILL.md",
+      "skillFolderHash": "9842067f7a2c6abc21c07a21bb5c04cfefccaa7a",
+      "installedAt": "2026-05-23T18:05:39.497Z",
+      "updatedAt": "2026-05-23T18:05:39.497Z"
+    },
+    "motion-advanced": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/motion-advanced/SKILL.md",
+      "skillFolderHash": "9fb87f39f2cd681fdab875ecc726d4fdb90bb6cf",
+      "installedAt": "2026-05-23T18:05:39.535Z",
+      "updatedAt": "2026-05-23T18:05:39.535Z"
+    },
+    "motion-foundations": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/motion-foundations/SKILL.md",
+      "skillFolderHash": "f5c0b57a3f7f9c05f8ee6d08dd16ca6546978b89",
+      "installedAt": "2026-05-23T18:05:39.554Z",
+      "updatedAt": "2026-05-23T18:05:39.554Z"
+    },
+    "motion-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/motion-patterns/SKILL.md",
+      "skillFolderHash": "b1db5d41b83a092b6ee4ce0815cae747e36640a0",
+      "installedAt": "2026-05-23T18:05:39.573Z",
+      "updatedAt": "2026-05-23T18:05:39.573Z"
+    },
+    "motion-ui": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/motion-ui/SKILL.md",
+      "skillFolderHash": "274251193abd2e9739b8b2be894b749b8c76f176",
+      "installedAt": "2026-05-23T18:05:39.591Z",
+      "updatedAt": "2026-05-23T18:05:39.591Z"
+    },
+    "mysql-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/mysql-patterns/SKILL.md",
+      "skillFolderHash": "f862998c6f227cf9ffa2746f855d5e9c8589854a",
+      "installedAt": "2026-05-23T18:05:39.612Z",
+      "updatedAt": "2026-05-23T18:05:39.612Z"
+    },
+    "nanoclaw-repl": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/nanoclaw-repl/SKILL.md",
+      "skillFolderHash": "0754e67853c3938d4106f61d4235854cec7076a5",
+      "installedAt": "2026-05-23T18:05:39.643Z",
+      "updatedAt": "2026-05-23T18:05:39.643Z"
+    },
+    "nestjs-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/nestjs-patterns/SKILL.md",
+      "skillFolderHash": "3410b178b80372493c7e701547e7f1b48b99160d",
+      "installedAt": "2026-05-23T18:05:39.691Z",
+      "updatedAt": "2026-05-23T18:05:39.691Z"
+    },
+    "netmiko-ssh-automation": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/netmiko-ssh-automation/SKILL.md",
+      "skillFolderHash": "ba7c91e73f942855566eb45a8475463ca83357b6",
+      "installedAt": "2026-05-23T18:05:39.731Z",
+      "updatedAt": "2026-05-23T18:05:39.731Z"
+    },
+    "network-bgp-diagnostics": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/network-bgp-diagnostics/SKILL.md",
+      "skillFolderHash": "7a2976e69717fcfaac001c250a9335fbc431caff",
+      "installedAt": "2026-05-23T18:05:39.752Z",
+      "updatedAt": "2026-05-23T18:05:39.752Z"
+    },
+    "network-config-validation": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/network-config-validation/SKILL.md",
+      "skillFolderHash": "ede582a105c69f51cb6ee7a6c1fafbc88aa49268",
+      "installedAt": "2026-05-23T18:05:39.779Z",
+      "updatedAt": "2026-05-23T18:05:39.779Z"
+    },
+    "network-interface-health": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/network-interface-health/SKILL.md",
+      "skillFolderHash": "5234fef11541641b53c345ac0c4b466d4c2039b6",
+      "installedAt": "2026-05-23T18:05:39.816Z",
+      "updatedAt": "2026-05-23T18:05:39.816Z"
+    },
+    "nextjs-turbopack": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/nextjs-turbopack/SKILL.md",
+      "skillFolderHash": "af649f890318433d8d76829bf117f468c49b46f4",
+      "installedAt": "2026-05-23T18:05:39.836Z",
+      "updatedAt": "2026-05-23T18:05:39.836Z"
+    },
+    "nodejs-keccak256": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/nodejs-keccak256/SKILL.md",
+      "skillFolderHash": "3877a735b43db63e64cc9ba3115ceb17581e7bcb",
+      "installedAt": "2026-05-23T18:05:39.883Z",
+      "updatedAt": "2026-05-23T18:05:39.883Z"
+    },
+    "nutrient-document-processing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/nutrient-document-processing/SKILL.md",
+      "skillFolderHash": "d5e868b5752539d0f54dbe1fd19a61c0ff7286a0",
+      "installedAt": "2026-05-23T18:05:39.929Z",
+      "updatedAt": "2026-05-23T18:05:39.929Z"
+    },
+    "nuxt4-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/nuxt4-patterns/SKILL.md",
+      "skillFolderHash": "f4047c63c0387816d33f54fa046dc8cf904a82bb",
+      "installedAt": "2026-05-23T18:05:39.948Z",
+      "updatedAt": "2026-05-23T18:05:39.948Z"
+    },
+    "openclaw-persona-forge": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/openclaw-persona-forge/SKILL.md",
+      "skillFolderHash": "4aef2a11160fca08ce369eed1021f5bc0ac951bf",
+      "installedAt": "2026-05-23T18:05:39.993Z",
+      "updatedAt": "2026-05-23T18:05:39.993Z"
+    },
+    "opensource-pipeline": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/opensource-pipeline/SKILL.md",
+      "skillFolderHash": "cb9d71fad8d86d635060409bc0ff73f2af15b7ab",
+      "installedAt": "2026-05-23T18:05:40.716Z",
+      "updatedAt": "2026-05-23T18:05:40.716Z"
+    },
+    "perl-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/perl-patterns/SKILL.md",
+      "skillFolderHash": "a85bcf727ac43182629082a6efa4f9f8ba2d37b9",
+      "installedAt": "2026-05-23T18:05:41.191Z",
+      "updatedAt": "2026-05-23T18:05:41.191Z"
+    },
+    "perl-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/perl-security/SKILL.md",
+      "skillFolderHash": "130e8c34225ae231432f1f4458898cc1f337a78f",
+      "installedAt": "2026-05-23T18:05:41.708Z",
+      "updatedAt": "2026-05-23T18:05:41.708Z"
+    },
+    "perl-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/perl-testing/SKILL.md",
+      "skillFolderHash": "49c5a147c0bfaf145ec8a2f8782b54febb3e7d61",
+      "installedAt": "2026-05-23T18:05:42.166Z",
+      "updatedAt": "2026-05-23T18:05:42.166Z"
+    },
+    "plan-orchestrate": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/plan-orchestrate/SKILL.md",
+      "skillFolderHash": "5aa4cca1ec18d53286bd3a69bc4c61bf6be6b6f4",
+      "installedAt": "2026-05-23T18:05:42.639Z",
+      "updatedAt": "2026-05-23T18:05:42.639Z"
+    },
+    "plankton-code-quality": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/plankton-code-quality/SKILL.md",
+      "skillFolderHash": "afe63f4f458c3d60b4421eff29e82c8beb3254ac",
+      "installedAt": "2026-05-23T18:05:43.169Z",
+      "updatedAt": "2026-05-23T18:05:43.169Z"
+    },
+    "postgres-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/postgres-patterns/SKILL.md",
+      "skillFolderHash": "e771430226181d5e607518d605076f7cf75c3795",
+      "installedAt": "2026-05-23T18:05:43.654Z",
+      "updatedAt": "2026-05-23T18:05:43.654Z"
+    },
+    "prisma-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/prisma-patterns/SKILL.md",
+      "skillFolderHash": "0238f50971e1d7b7899a4ee4339db8260fcaf477",
+      "installedAt": "2026-05-23T18:05:44.355Z",
+      "updatedAt": "2026-05-23T18:05:44.355Z"
+    },
+    "product-capability": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/product-capability/SKILL.md",
+      "skillFolderHash": "563243358973888b3d971954d0569fe9b6b54292",
+      "installedAt": "2026-05-23T18:05:44.858Z",
+      "updatedAt": "2026-05-23T18:05:44.858Z"
+    },
+    "product-lens": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/product-lens/SKILL.md",
+      "skillFolderHash": "603488a56807bde4d5b8631218e491acbcf18255",
+      "installedAt": "2026-05-23T18:05:45.500Z",
+      "updatedAt": "2026-05-23T18:05:45.500Z"
+    },
+    "production-audit": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/production-audit/SKILL.md",
+      "skillFolderHash": "16396d9c82aaf62421c6e99ada0c81dc129d3c04",
+      "installedAt": "2026-05-23T18:05:45.527Z",
+      "updatedAt": "2026-05-23T18:05:45.527Z"
+    },
+    "production-scheduling": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/production-scheduling/SKILL.md",
+      "skillFolderHash": "9aedde6c785018f7c0699334ad0a1b6d4d384b4b",
+      "installedAt": "2026-05-23T18:05:45.562Z",
+      "updatedAt": "2026-05-23T18:05:45.562Z"
+    },
+    "project-flow-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/project-flow-ops/SKILL.md",
+      "skillFolderHash": "2e5bf9aebec4c178bd35ba5b1457e9df13aec8b0",
+      "installedAt": "2026-05-23T18:05:45.583Z",
+      "updatedAt": "2026-05-23T18:05:45.583Z"
+    },
+    "prompt-optimizer": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/prompt-optimizer/SKILL.md",
+      "skillFolderHash": "af7cd9fbdfefb7858b662623fda40ecc073ecd80",
+      "installedAt": "2026-05-23T18:05:45.621Z",
+      "updatedAt": "2026-05-23T18:05:45.621Z"
+    },
+    "python-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/python-patterns/SKILL.md",
+      "skillFolderHash": "ba415629aa3926cd18f1def2d2a17d9041d8cf05",
+      "installedAt": "2026-05-23T18:05:45.650Z",
+      "updatedAt": "2026-05-23T18:05:45.650Z"
+    },
+    "python-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/python-testing/SKILL.md",
+      "skillFolderHash": "e2d8d8141d1884109c1fe36a74a0d2a978cd2f55",
+      "installedAt": "2026-05-23T18:05:45.697Z",
+      "updatedAt": "2026-05-23T18:05:45.697Z"
+    },
+    "pytorch-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/pytorch-patterns/SKILL.md",
+      "skillFolderHash": "e14d9a75ff47b312ef0e49a20358e054a32029e8",
+      "installedAt": "2026-05-23T18:05:45.749Z",
+      "updatedAt": "2026-05-23T18:05:45.749Z"
+    },
+    "quality-nonconformance": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/quality-nonconformance/SKILL.md",
+      "skillFolderHash": "e408dfcfbd48d5f079813ec37a10285f1710f90e",
+      "installedAt": "2026-05-23T18:05:45.789Z",
+      "updatedAt": "2026-05-23T18:05:45.789Z"
+    },
+    "quarkus-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/quarkus-patterns/SKILL.md",
+      "skillFolderHash": "b925589787d9d1f2181a3bc75dab6bd7f558e4cb",
+      "installedAt": "2026-05-23T18:05:45.833Z",
+      "updatedAt": "2026-05-23T18:05:45.833Z"
+    },
+    "quarkus-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/quarkus-security/SKILL.md",
+      "skillFolderHash": "3340cd6abac81326e0047406e8ffc4ecd85f8dea",
+      "installedAt": "2026-05-23T18:05:45.883Z",
+      "updatedAt": "2026-05-23T18:05:45.883Z"
+    },
+    "quarkus-tdd": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/quarkus-tdd/SKILL.md",
+      "skillFolderHash": "15ea3c00b23a4e5c54422399d30d5ef7118107e3",
+      "installedAt": "2026-05-23T18:05:45.929Z",
+      "updatedAt": "2026-05-23T18:05:45.929Z"
+    },
+    "quarkus-verification": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/quarkus-verification/SKILL.md",
+      "skillFolderHash": "339e83af18657d267b2cbaf261ddc4f09f78abd4",
+      "installedAt": "2026-05-23T18:05:45.974Z",
+      "updatedAt": "2026-05-23T18:05:45.974Z"
+    },
+    "ralphinho-rfc-pipeline": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ralphinho-rfc-pipeline/SKILL.md",
+      "skillFolderHash": "2c6368937d617718d6f67689d964c080eeabffbd",
+      "installedAt": "2026-05-23T18:05:45.997Z",
+      "updatedAt": "2026-05-23T18:05:45.997Z"
+    },
+    "recsys-pipeline-architect": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/recsys-pipeline-architect/SKILL.md",
+      "skillFolderHash": "33dcc87ead372581a22bd29d6c26d68283651c16",
+      "installedAt": "2026-05-23T18:05:46.017Z",
+      "updatedAt": "2026-05-23T18:05:46.017Z"
+    },
+    "redis-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/redis-patterns/SKILL.md",
+      "skillFolderHash": "5ac71440c46859122b9f6394f0f5e0f27b027ca4",
+      "installedAt": "2026-05-23T18:05:46.065Z",
+      "updatedAt": "2026-05-23T18:05:46.065Z"
+    },
+    "regex-vs-llm-structured-text": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/regex-vs-llm-structured-text/SKILL.md",
+      "skillFolderHash": "b41bd08d69dd64b58d878ebfe5ae5c306cf95282",
+      "installedAt": "2026-05-23T18:05:46.085Z",
+      "updatedAt": "2026-05-23T18:05:46.085Z"
+    },
+    "remotion-video-creation": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/remotion-video-creation/SKILL.md",
+      "skillFolderHash": "5aeff2104b55781608a24c08989d3bc75a04dcdb",
+      "installedAt": "2026-05-23T18:05:46.118Z",
+      "updatedAt": "2026-05-23T18:05:46.118Z"
+    },
+    "repo-scan": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/repo-scan/SKILL.md",
+      "skillFolderHash": "fd510a462d17307812d83fc1f5d724755290c5bc",
+      "installedAt": "2026-05-23T18:05:46.165Z",
+      "updatedAt": "2026-05-23T18:05:46.165Z"
+    },
+    "research-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/research-ops/SKILL.md",
+      "skillFolderHash": "e5d0af05638191b65334e874936480130924145a",
+      "installedAt": "2026-05-23T18:05:46.186Z",
+      "updatedAt": "2026-05-23T18:05:46.186Z"
+    },
+    "returns-reverse-logistics": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/returns-reverse-logistics/SKILL.md",
+      "skillFolderHash": "91df2908f6b2345cf4de2b0405c267e0a68b061f",
+      "installedAt": "2026-05-23T18:05:46.204Z",
+      "updatedAt": "2026-05-23T18:05:46.204Z"
+    },
+    "rules-distill": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/rules-distill/SKILL.md",
+      "skillFolderHash": "c45b8ce0f9ab7e73fd20a044316b7753039bb6a1",
+      "installedAt": "2026-05-23T18:05:46.222Z",
+      "updatedAt": "2026-05-23T18:05:46.222Z"
+    },
+    "rust-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/rust-patterns/SKILL.md",
+      "skillFolderHash": "67044ddf6e68f4ff15544bc061b31c93ac16cdba",
+      "installedAt": "2026-05-23T18:05:46.274Z",
+      "updatedAt": "2026-05-23T18:05:46.274Z"
+    },
+    "rust-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/rust-testing/SKILL.md",
+      "skillFolderHash": "d1a20de880fd1146afd6f895c26e3a2fee9b445e",
+      "installedAt": "2026-05-23T18:05:46.294Z",
+      "updatedAt": "2026-05-23T18:05:46.294Z"
+    },
+    "safety-guard": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/safety-guard/SKILL.md",
+      "skillFolderHash": "ada62a8fc7c9908bc570d3a92272a713c14dfdea",
+      "installedAt": "2026-05-23T18:05:46.340Z",
+      "updatedAt": "2026-05-23T18:05:46.340Z"
+    },
+    "santa-method": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/santa-method/SKILL.md",
+      "skillFolderHash": "a205f0a21b6439c435083d2e03a9736ebc3a8b7b",
+      "installedAt": "2026-05-23T18:05:46.391Z",
+      "updatedAt": "2026-05-23T18:05:46.391Z"
+    },
+    "pubmed-database": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/scientific-db-pubmed-database/SKILL.md",
+      "skillFolderHash": "3f94c4741649dc6caefd92de1e5ef02a42eac4e0",
+      "installedAt": "2026-05-23T18:05:46.414Z",
+      "updatedAt": "2026-05-23T18:05:46.414Z"
+    },
+    "uspto-database": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/scientific-db-uspto-database/SKILL.md",
+      "skillFolderHash": "c8247c54b01eaa8d6b31d3e63ffd710855756d43",
+      "installedAt": "2026-05-23T18:05:46.433Z",
+      "updatedAt": "2026-05-23T18:05:46.433Z"
+    },
+    "gget": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/scientific-pkg-gget/SKILL.md",
+      "skillFolderHash": "87c7579c2c1ee18718ab6ba9391601ded7c24191",
+      "installedAt": "2026-05-23T18:05:46.467Z",
+      "updatedAt": "2026-05-23T18:05:46.467Z"
+    },
+    "literature-review": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/scientific-thinking-literature-review/SKILL.md",
+      "skillFolderHash": "4372c06fd8ad72ce107ba04df899d9bcd263c8f2",
+      "installedAt": "2026-05-23T18:05:46.518Z",
+      "updatedAt": "2026-05-23T18:05:46.518Z"
+    },
+    "scholar-evaluation": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/scientific-thinking-scholar-evaluation/SKILL.md",
+      "skillFolderHash": "cf806f9b05c7871550799cf1b0df3d9075bd6079",
+      "installedAt": "2026-05-23T18:05:46.570Z",
+      "updatedAt": "2026-05-23T18:05:46.570Z"
+    },
+    "search-first": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/search-first/SKILL.md",
+      "skillFolderHash": "80c622d170947604e74af20e048f63a4d60d3958",
+      "installedAt": "2026-05-23T18:05:46.604Z",
+      "updatedAt": "2026-05-23T18:05:46.604Z"
+    },
+    "security-bounty-hunter": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/security-bounty-hunter/SKILL.md",
+      "skillFolderHash": "33b9c5c807da9f5361bf73a9e4a76522981fb5df",
+      "installedAt": "2026-05-23T18:05:46.646Z",
+      "updatedAt": "2026-05-23T18:05:46.646Z"
+    },
+    "security-review": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/security-review/SKILL.md",
+      "skillFolderHash": "5e3446c206da0a31014d7c01277d0146bc7c13de",
+      "installedAt": "2026-05-23T18:05:46.666Z",
+      "updatedAt": "2026-05-23T18:05:46.666Z"
+    },
+    "security-scan": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/security-scan/SKILL.md",
+      "skillFolderHash": "6d73ded3733c37f5fd7637d48a3d44959f7e0f7e",
+      "installedAt": "2026-05-23T18:05:46.714Z",
+      "updatedAt": "2026-05-23T18:05:46.714Z"
+    },
+    "seo": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/seo/SKILL.md",
+      "skillFolderHash": "d85d67d93d768dc3a920a92d222c99dca1c92e05",
+      "installedAt": "2026-05-23T18:05:46.749Z",
+      "updatedAt": "2026-05-23T18:05:46.749Z"
+    },
+    "skill-comply": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/skill-comply/SKILL.md",
+      "skillFolderHash": "dca1c675380496217f865f93da5e4be5770da0c9",
+      "installedAt": "2026-05-23T18:05:46.801Z",
+      "updatedAt": "2026-05-23T18:05:46.801Z"
+    },
+    "skill-scout": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/skill-scout/SKILL.md",
+      "skillFolderHash": "08d1033bdbb0593fba642c8f7f3e3560b3a46836",
+      "installedAt": "2026-05-23T18:05:46.820Z",
+      "updatedAt": "2026-05-23T18:05:46.820Z"
+    },
+    "skill-stocktake": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/skill-stocktake/SKILL.md",
+      "skillFolderHash": "168aea3a0005ea3f9d004f2d209a66b04312eb8a",
+      "installedAt": "2026-05-23T18:05:46.846Z",
+      "updatedAt": "2026-05-23T18:05:46.846Z"
+    },
+    "social-graph-ranker": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/social-graph-ranker/SKILL.md",
+      "skillFolderHash": "e15fe1c465e5b3ca9a77df836356a1ebaefaa6e5",
+      "installedAt": "2026-05-23T18:05:46.889Z",
+      "updatedAt": "2026-05-23T18:05:46.889Z"
+    },
+    "springboot-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/springboot-patterns/SKILL.md",
+      "skillFolderHash": "361776b6e71add1449c384835ee399408c83211a",
+      "installedAt": "2026-05-23T18:05:46.939Z",
+      "updatedAt": "2026-05-23T18:05:46.939Z"
+    },
+    "springboot-security": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/springboot-security/SKILL.md",
+      "skillFolderHash": "c09bc160d19dfb9018687a42c13264c3b77cf0fb",
+      "installedAt": "2026-05-23T18:05:46.984Z",
+      "updatedAt": "2026-05-23T18:05:46.984Z"
+    },
+    "springboot-tdd": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/springboot-tdd/SKILL.md",
+      "skillFolderHash": "b37640bd17ee7498c701eb1abdaec17190609fe8",
+      "installedAt": "2026-05-23T18:05:47.003Z",
+      "updatedAt": "2026-05-23T18:05:47.003Z"
+    },
+    "springboot-verification": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/springboot-verification/SKILL.md",
+      "skillFolderHash": "1863082cb63588d1d001648a91df474908ceffb6",
+      "installedAt": "2026-05-23T18:05:47.041Z",
+      "updatedAt": "2026-05-23T18:05:47.041Z"
+    },
+    "strategic-compact": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/strategic-compact/SKILL.md",
+      "skillFolderHash": "be74859df633628ed14f0d3b58f11c4f6899ff39",
+      "installedAt": "2026-05-23T18:05:47.094Z",
+      "updatedAt": "2026-05-23T18:05:47.094Z"
+    },
+    "swift-actor-persistence": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/swift-actor-persistence/SKILL.md",
+      "skillFolderHash": "039e3350738cca0f5b2bd955fa06f9b6f37edadd",
+      "installedAt": "2026-05-23T18:05:47.135Z",
+      "updatedAt": "2026-05-23T18:05:47.135Z"
+    },
+    "swift-concurrency-6-2": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/swift-concurrency-6-2/SKILL.md",
+      "skillFolderHash": "4302d8d6e0408fcd12c984b53694b879023430ee",
+      "installedAt": "2026-05-23T18:05:47.184Z",
+      "updatedAt": "2026-05-23T18:05:47.184Z"
+    },
+    "swift-protocol-di-testing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/swift-protocol-di-testing/SKILL.md",
+      "skillFolderHash": "5450aaff0cc23dc21657a0225ad7fdf4dcf05dc5",
+      "installedAt": "2026-05-23T18:05:47.209Z",
+      "updatedAt": "2026-05-23T18:05:47.209Z"
+    },
+    "swiftui-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/swiftui-patterns/SKILL.md",
+      "skillFolderHash": "ef92786d5afa9098c321a94b8aaee9b36fb3f39b",
+      "installedAt": "2026-05-23T18:05:47.227Z",
+      "updatedAt": "2026-05-23T18:05:47.227Z"
+    },
+    "tdd-workflow": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/tdd-workflow/SKILL.md",
+      "skillFolderHash": "f7fb8f8544ae905ae209df8340a0fefc25ef207f",
+      "installedAt": "2026-05-23T18:05:47.246Z",
+      "updatedAt": "2026-05-23T18:05:47.246Z"
+    },
+    "team-builder": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/team-builder/SKILL.md",
+      "skillFolderHash": "281a7517bfff36d23b0debbb2be35e8075801967",
+      "installedAt": "2026-05-23T18:05:47.264Z",
+      "updatedAt": "2026-05-23T18:05:47.264Z"
+    },
+    "terminal-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/terminal-ops/SKILL.md",
+      "skillFolderHash": "120e1097a8b13ccb69b53311b5b333059812a46d",
+      "installedAt": "2026-05-23T18:05:47.281Z",
+      "updatedAt": "2026-05-23T18:05:47.281Z"
+    },
+    "tinystruct-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/tinystruct-patterns/SKILL.md",
+      "skillFolderHash": "504ef64dffffa6a702383b81d675afadc0e86beb",
+      "installedAt": "2026-05-23T18:05:47.329Z",
+      "updatedAt": "2026-05-23T18:05:47.329Z"
+    },
+    "token-budget-advisor": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/token-budget-advisor/SKILL.md",
+      "skillFolderHash": "60ab4435d102af1c8aad5eb7b8209a85ada1b8f9",
+      "installedAt": "2026-05-23T18:05:47.381Z",
+      "updatedAt": "2026-05-23T18:05:47.381Z"
+    },
+    "ui-demo": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ui-demo/SKILL.md",
+      "skillFolderHash": "b3516b67846e7734e095828fbb69789cdb8b45b1",
+      "installedAt": "2026-05-23T18:05:47.428Z",
+      "updatedAt": "2026-05-23T18:05:47.428Z"
+    },
+    "ui-to-vue": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/ui-to-vue/SKILL.md",
+      "skillFolderHash": "56b9c05bc137dd8c818e02eebce5220136d1ad17",
+      "installedAt": "2026-05-23T18:05:47.477Z",
+      "updatedAt": "2026-05-23T18:05:47.477Z"
+    },
+    "uncloud": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/uncloud/SKILL.md",
+      "skillFolderHash": "1ca6ae0deeb6437dbf56f563c4e69d452627772d",
+      "installedAt": "2026-05-23T18:05:47.499Z",
+      "updatedAt": "2026-05-23T18:05:47.499Z"
+    },
+    "unified-notifications-ops": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/unified-notifications-ops/SKILL.md",
+      "skillFolderHash": "749d72bf05101f545c34e797ec5eef68be2db98f",
+      "installedAt": "2026-05-23T18:05:47.549Z",
+      "updatedAt": "2026-05-23T18:05:47.549Z"
+    },
+    "verification-loop": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/verification-loop/SKILL.md",
+      "skillFolderHash": "4d5a20ba9bb39ee743bda6de3f33aecc68e1cb2d",
+      "installedAt": "2026-05-23T18:05:47.592Z",
+      "updatedAt": "2026-05-23T18:05:47.592Z"
+    },
+    "video-editing": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/video-editing/SKILL.md",
+      "skillFolderHash": "fb448acaea21d9cb2cfd8f51937ec53480a7b0d4",
+      "installedAt": "2026-05-23T18:05:47.612Z",
+      "updatedAt": "2026-05-23T18:05:47.612Z"
+    },
+    "videodb": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/videodb/SKILL.md",
+      "skillFolderHash": "0002e9709186abc01448d03c6710ea9840f37670",
+      "installedAt": "2026-05-23T18:05:47.643Z",
+      "updatedAt": "2026-05-23T18:05:47.643Z"
+    },
+    "visa-doc-translate": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/visa-doc-translate/SKILL.md",
+      "skillFolderHash": "1c3a3aeb0317840039e5f497445fddedb3fd5313",
+      "installedAt": "2026-05-23T18:05:47.679Z",
+      "updatedAt": "2026-05-23T18:05:47.679Z"
+    },
+    "vite-patterns": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/vite-patterns/SKILL.md",
+      "skillFolderHash": "18bb4c8d2713472a9baf98cdc11ca86041e161b7",
+      "installedAt": "2026-05-23T18:05:47.727Z",
+      "updatedAt": "2026-05-23T18:05:47.727Z"
+    },
+    "windows-desktop-e2e": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/windows-desktop-e2e/SKILL.md",
+      "skillFolderHash": "d2f44a3027a0967b92152725b98a6d9d3094fef5",
+      "installedAt": "2026-05-23T18:05:47.776Z",
+      "updatedAt": "2026-05-23T18:05:47.776Z"
+    },
+    "workspace-surface-audit": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/workspace-surface-audit/SKILL.md",
+      "skillFolderHash": "d473e713daec81becc7d870703f84126e918eec9",
+      "installedAt": "2026-05-23T18:05:47.797Z",
+      "updatedAt": "2026-05-23T18:05:47.797Z"
+    },
+    "x-api": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": "skills/x-api/SKILL.md",
+      "skillFolderHash": "831742b14780d77a4413792190fbb93530446729",
+      "installedAt": "2026-05-23T18:05:47.828Z",
+      "updatedAt": "2026-05-23T18:05:47.828Z"
+    },
+    "everything-claude-code": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": ".agents/skills/everything-claude-code/SKILL.md",
+      "skillFolderHash": "f414de064c6d9e819d114ca9f56de5697a2dfecf",
+      "installedAt": "2026-05-23T18:05:47.868Z",
+      "updatedAt": "2026-05-23T18:05:47.868Z"
+    },
+    "everything-claude-code-conventions": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/affaan-m/everything-claude-code.git",
+      "skillPath": ".claude/skills/everything-claude-code/SKILL.md",
+      "skillFolderHash": "92be3d0d6791248727ee4491f241c9e1bd7780cf",
+      "installedAt": "2026-05-23T18:05:47.926Z",
+      "updatedAt": "2026-05-23T18:05:47.926Z"
+    },
+    "brainstorming": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/brainstorming/SKILL.md",
+      "skillFolderHash": "f260c775073816860fef8a37c032ac77e2ff5821",
+      "installedAt": "2026-05-23T18:06:01.350Z",
+      "updatedAt": "2026-05-23T18:06:01.350Z"
+    },
+    "dispatching-parallel-agents": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/dispatching-parallel-agents/SKILL.md",
+      "skillFolderHash": "ebd0490e6b0bccfdb9f9c0cc9dd6a066036c8d89",
+      "installedAt": "2026-05-23T18:06:01.398Z",
+      "updatedAt": "2026-05-23T18:06:01.398Z"
+    },
+    "executing-plans": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/executing-plans/SKILL.md",
+      "skillFolderHash": "7c20d2bd7ff7b166ea3064e21b1e5f0455750878",
+      "installedAt": "2026-05-23T18:06:01.415Z",
+      "updatedAt": "2026-05-23T18:06:01.415Z"
+    },
+    "finishing-a-development-branch": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/finishing-a-development-branch/SKILL.md",
+      "skillFolderHash": "782e09faa5dcf7e9a7a173bd14b5622e35b80169",
+      "installedAt": "2026-05-23T18:06:01.465Z",
+      "updatedAt": "2026-05-23T18:06:01.465Z"
+    },
+    "receiving-code-review": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/receiving-code-review/SKILL.md",
+      "skillFolderHash": "7750c56fddb8b2f1cbdb1550a6e3e40d2eeac5f1",
+      "installedAt": "2026-05-23T18:06:01.517Z",
+      "updatedAt": "2026-05-23T18:06:01.517Z"
+    },
+    "requesting-code-review": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/requesting-code-review/SKILL.md",
+      "skillFolderHash": "ff419ec159bdf5ff2f2d83c7e544c586bcde69bb",
+      "installedAt": "2026-05-23T18:06:01.562Z",
+      "updatedAt": "2026-05-23T18:06:01.562Z"
+    },
+    "subagent-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/subagent-driven-development/SKILL.md",
+      "skillFolderHash": "73b43347c1bdc10f6ab81a5cdb036dd1c8098cc0",
+      "installedAt": "2026-05-23T18:06:01.610Z",
+      "updatedAt": "2026-05-23T18:06:01.610Z"
+    },
+    "systematic-debugging": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/systematic-debugging/SKILL.md",
+      "skillFolderHash": "e96f5f2620c17069d668be1880d5492e34c84ceb",
+      "installedAt": "2026-05-23T18:06:01.653Z",
+      "updatedAt": "2026-05-23T18:06:01.653Z"
+    },
+    "test-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/test-driven-development/SKILL.md",
+      "skillFolderHash": "98904a7d8e0e04b9bd46220b9b17298f45fe0b72",
+      "installedAt": "2026-05-23T18:06:01.694Z",
+      "updatedAt": "2026-05-23T18:06:01.694Z"
+    },
+    "using-git-worktrees": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/using-git-worktrees/SKILL.md",
+      "skillFolderHash": "13a9643fb9e4b236173f7d4b56b15dac10394f1b",
+      "installedAt": "2026-05-23T18:06:01.728Z",
+      "updatedAt": "2026-05-23T18:06:01.728Z"
+    },
+    "using-superpowers": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/using-superpowers/SKILL.md",
+      "skillFolderHash": "225dd70596c396940ff158335a954a64d93ece40",
+      "installedAt": "2026-05-23T18:06:01.765Z",
+      "updatedAt": "2026-05-23T18:06:01.765Z"
+    },
+    "verification-before-completion": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/verification-before-completion/SKILL.md",
+      "skillFolderHash": "ceb2f1f67f4cadb29b32a06e54d3d0be832071f5",
+      "installedAt": "2026-05-23T18:06:01.814Z",
+      "updatedAt": "2026-05-23T18:06:01.814Z"
+    },
+    "writing-plans": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/writing-plans/SKILL.md",
+      "skillFolderHash": "8fe8e8b6ee9e5cbe53cb172a36f0dc31f9875847",
+      "installedAt": "2026-05-23T18:06:01.834Z",
+      "updatedAt": "2026-05-23T18:06:01.834Z"
+    },
+    "writing-skills": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/obra/superpowers.git",
+      "skillPath": "skills/writing-skills/SKILL.md",
+      "skillFolderHash": "80e8c7d3be99d55d5d76c9516cc45a1e7f48f281",
+      "installedAt": "2026-05-23T18:06:01.872Z",
+      "updatedAt": "2026-05-23T18:06:01.872Z"
+    }
+  },
+  "dismissed": {}
+}

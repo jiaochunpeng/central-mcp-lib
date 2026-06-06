@@ -1,0 +1,24 @@
+{
+  "name": "beem-marketplace",
+  "owner": {
+    "name": "Joseph Jiao"
+  },
+  "description": "Local marketplace for Beem agent skills, sourced from the central skill library at ~/.agents/skills/. Grouped into per-domain plugins enabled per project via enabledPlugins.",
+  "plugins": [
+    {
+      "name": "crm-skills",
+      "source": "./crm-skills",
+      "description": "Dynamics 365 CRM operator skills: query/explore, CRM-to-CRM copy, PII detection & masking, and CX data load/curate."
+    },
+    {
+      "name": "banking-skills",
+      "source": "./banking-skills",
+      "description": "Member-facing conversational banking skills: balance check, new chequing, recent activity, identity verification."
+    },
+    {
+      "name": "dna-crm-skills",
+      "source": "./dna-crm-skills",
+      "description": "DNA-to-CRM in-house integration skills: Dataverse Web API content generation and SSIS CSV-to-CRM analysis."
+    }
+  ]
+}

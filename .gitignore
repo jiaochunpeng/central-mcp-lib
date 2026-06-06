@@ -1,0 +1,46 @@
+# ===== Build / env artifacts =====
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+node_modules/
+dist/
+build/
+*.log
+
+# ===== Secrets / credentials — NEVER commit =====
+# General patterns
+*.env
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+*password*
+local.settings.json
+id_rsa*
+
+# Live connection/profile config (keep *.example.* templates)
+*-profiles.ini
+*-servers.ini
+
+# Specific secret files discovered 2026-06-05
+mcp/agent-relay/sql-admin-password.txt
+mcp/agent-relay/deploy-vars.json
+mcp/beem-dna/credentials.env
+mcp/crmagent/crm-profiles.ini
+mcp/dba/dba-servers.ini
+mcp/entra-login/entra-profiles.ini
+skills/continuous-learning/config.json
+skills/continuous-learning-v2/config.json
+
+# Re-include example/template files (must come AFTER the ignores above)
+!*.example.ini
+!*.example.env
+!*.env.example
+!*.example.*

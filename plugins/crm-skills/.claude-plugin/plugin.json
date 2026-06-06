@@ -1,0 +1,8 @@
+{
+  "name": "crm-skills",
+  "description": "Dynamics 365 CRM operator skills: query/explore, CRM-to-CRM copy, PII detection & masking, and CX data load/curate.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Joseph Jiao"
+  }
+}

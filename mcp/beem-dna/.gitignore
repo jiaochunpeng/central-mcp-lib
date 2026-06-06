@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Credentials — never commit these. They are user-scoped (ACL-locked) and
+# only live in this central lib, never in any project tree.
+credentials.env
+API Key*.txt

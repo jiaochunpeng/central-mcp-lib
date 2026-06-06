@@ -1,0 +1,8 @@
+{
+  "name": "banking-skills",
+  "description": "Member-facing conversational banking skills: balance check, new chequing, recent activity, identity verification.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Joseph Jiao"
+  }
+}

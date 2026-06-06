@@ -1,0 +1,8 @@
+{
+  "name": "dna-crm-skills",
+  "description": "DNA-to-CRM in-house integration skills: Dataverse Web API content generation and SSIS CSV-to-CRM analysis.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Joseph Jiao"
+  }
+}

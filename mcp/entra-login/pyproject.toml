@@ -1,0 +1,28 @@
+[project]
+name = "entra-login-mcp"
+version = "0.1.0"
+description = "MCP server: global sign-in profile manager for Azure, Azure DevOps, Microsoft Fabric, and Power Platform. Per-profile secrets in Key Vault; bootstrap SP in OS keychain."
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.2.0",
+    "azure-identity>=1.16",
+    "azure-keyvault-secrets>=4.8",
+    "keyring>=25.0",
+    "cryptography>=43",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["entra_login*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "integration: tests that touch real Azure / Key Vault / CLIs",
+]

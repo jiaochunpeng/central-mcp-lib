@@ -1,0 +1,27 @@
+[project]
+name = "crmagent-mcp"
+version = "0.1.0"
+description = "MCP server for Dynamics 365 CRM (query, metadata, CRUD, PII masking, CRM-to-CRM copy)."
+requires-python = ">=3.13"
+dependencies = [
+    "mcp>=1.2.0",
+    "msal>=1.30",
+    "faker>=30.0",
+    "requests>=2.32",
+    "keyring>=24",
+    "pii",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.uv.sources]
+pii = { path = "../pii", editable = true }
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crmagent*"]
