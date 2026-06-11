@@ -6,8 +6,9 @@ we shell out and parse ``KEY=VALUE`` lines. Only a signature is ever returned.
 from __future__ import annotations
 
 import base64
-import subprocess
 from pathlib import Path
+
+from ..shell import run as _shell_run
 
 _PS1 = Path(__file__).resolve().parent / "hello_sign.ps1"
 DEFAULT_KEY = "entra-login-hello"
@@ -18,27 +19,29 @@ class HelloError(RuntimeError):
 
 
 def _run(args: list[str], timeout: int = 120) -> dict[str, str]:
+    # shell.run gives file-based capture (no blocking on grandchild-held pipe
+    # handles, e.g. Add-Type's csc.exe), DEVNULL stdin (powershell can't read
+    # the MCP server's JSON-RPC stream), and a tree kill on timeout.
     cmd = [
         "powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass",
         "-File", str(_PS1), *args,
     ]
-    try:
-        p = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
-    except FileNotFoundError:
+    res = _shell_run(cmd, timeout=timeout)
+    if res.returncode == 127:
         raise HelloError("powershell.exe not found")
-    except subprocess.TimeoutExpired:
+    if res.returncode == 124:
         raise HelloError(f"Hello prompt timed out after {timeout}s (no scan?)")
 
     out: dict[str, str] = {}
-    for line in (p.stdout or "").splitlines():
+    for line in (res.stdout or "").splitlines():
         line = line.strip()
         if "=" in line:
             k, v = line.split("=", 1)
             out[k.strip()] = v.strip()
     if "ERROR" in out:
         raise HelloError(out["ERROR"])
-    if p.returncode != 0:
-        raise HelloError((p.stderr or "").strip() or f"powershell exit {p.returncode}")
+    if res.returncode != 0:
+        raise HelloError((res.stderr or "").strip() or f"powershell exit {res.returncode}")
     return out
 
 
