@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from .detector import scan_pii
+from .detector import scan_pii, DISABLED_ENTITIES
 from .masker import mask
 
 
@@ -176,6 +176,7 @@ def _scan_image(p: Path) -> list[dict[str, Any]]:
             ),
         }
         for r in results
+        if r.entity_type not in DISABLED_ENTITIES
     ]
 
 
