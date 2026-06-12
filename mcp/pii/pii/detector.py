@@ -22,9 +22,15 @@ DEFAULT_SCORE_THRESHOLD = float(os.environ.get("PII_SCORE_THRESHOLD", "0.4"))
 # scanners/maskers built on them). Override via PII_DISABLED_ENTITIES — a
 # comma-separated list of Presidio entity names; set it to an empty string to
 # re-enable everything.
+# MEDICAL_LICENSE is Presidio's US DEA practitioner-licence matcher (2 letters +
+# 7 digits + checksum) — irrelevant to Canadian data and a constant false positive
+# inside hex hashes (lockfiles, digests). Canadian health numbers are covered by
+# CA_BC_PHN / CA_OHIP / CA_RAMQ instead.
 DISABLED_ENTITIES: frozenset[str] = frozenset(
     e.strip().upper()
-    for e in os.environ.get("PII_DISABLED_ENTITIES", "IP_ADDRESS,URL").split(",")
+    for e in os.environ.get(
+        "PII_DISABLED_ENTITIES", "IP_ADDRESS,URL,MEDICAL_LICENSE"
+    ).split(",")
     if e.strip()
 )
 

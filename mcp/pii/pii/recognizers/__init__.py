@@ -6,6 +6,7 @@ from presidio_analyzer import AnalyzerEngine
 from .street import build_street_recognizer
 from .ca import (
     build_ca_sin_recognizer,
+    build_ca_bc_phn_recognizer,
     build_ca_passport_recognizer,
     build_ca_ohip_recognizer,
     build_ca_ramq_recognizer,
@@ -14,7 +15,7 @@ from .ca import (
 
 
 _CUSTOM_ENTITIES = {
-    "STREET_ADDRESS", "CA_SIN", "CA_PASSPORT",
+    "STREET_ADDRESS", "CA_SIN", "CA_BC_PHN", "CA_PASSPORT",
     "CA_OHIP", "CA_RAMQ", "CA_DRIVER_LICENSE",
 }
 
@@ -31,6 +32,7 @@ def register_custom_recognizers(engine: AnalyzerEngine) -> None:
 
     engine.registry.add_recognizer(build_street_recognizer())
     engine.registry.add_recognizer(build_ca_sin_recognizer())
+    engine.registry.add_recognizer(build_ca_bc_phn_recognizer())
     engine.registry.add_recognizer(build_ca_passport_recognizer())
     engine.registry.add_recognizer(build_ca_ohip_recognizer())
     engine.registry.add_recognizer(build_ca_ramq_recognizer())

@@ -31,6 +31,7 @@ DEFAULT_MODE_BY_ENTITY: dict[str, MaskMode] = {
     "US_DRIVER_LICENSE": MaskMode.REDACT,
     "CA_DRIVER_LICENSE": MaskMode.REDACT,
     "CA_OHIP": MaskMode.REDACT,
+    "CA_BC_PHN": MaskMode.REDACT,
     "CA_RAMQ": MaskMode.REDACT,
     "MEDICAL_LICENSE": MaskMode.REDACT,
     # Joinable across tables without exposing the value
